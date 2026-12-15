@@ -1,0 +1,4 @@
+com\ipsaynan\IpsAynanApplication.class
+com\ipsaynan\repository\UsuarioRepository.class
+com\ipsaynan\controller\UsuarioController.class
+com\ipsaynan\model\Usuario.class
